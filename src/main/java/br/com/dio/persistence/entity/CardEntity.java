@@ -10,4 +10,6 @@ public class CardEntity {
     private String description;
     private BoardColumnEntity boardColumn = new BoardColumnEntity();
 
+    public void setTitle(String next) {
+    }
 }

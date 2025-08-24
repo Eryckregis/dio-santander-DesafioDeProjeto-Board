@@ -22,6 +22,10 @@ public class BoardMenu {
 
     private final BoardEntity entity;
 
+    public BoardMenu(BoardEntity entity) {
+        this.entity = entity;
+    }
+
     public void execute() {
         try {
             System.out.printf("Bem vindo ao board %s, selecione a operação desejada\n", entity.getId());

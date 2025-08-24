@@ -19,6 +19,9 @@ public class MigrationStrategy {
 
     private final Connection connection;
 
+    public MigrationStrategy(Connection connection) {
+    }
+
     public void executeMigration(){
         var originalOut = System.out;
         var originalErr = System.err;
